@@ -1,0 +1,13 @@
+data/
+outputs/
+.venv/
+__pycache__/
+*.pyc
+*.parquet
+*.csv
+*.pkl
+.env*
+*.ex5
+*.log
+*.pem
+credentials*
