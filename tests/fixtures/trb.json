@@ -1,0 +1,15 @@
+[
+  {
+    "name": "alternating signs reach equality",
+    "config": {"L": 6},
+    "midpoints": [100, 101, 100, 101, 100, 101],
+    "expected": {"id": 1, "start_seq": 2, "end_seq": 6, "threshold": 3, "ticks": 5, "plus": 3, "minus": 2, "open": 101, "high": 101, "low": 100, "close": 101}
+  },
+  {
+    "name": "TRB reference p. 2 worked example",
+    "config": {"L": 8, "q": 0.625, "w_L": 0.25, "w_q": 0.25},
+    "midpoints": [100, 101, 100, 101, 102, 101, 102, 103],
+    "expected": {"id": 1, "start_seq": 2, "end_seq": 8, "threshold": 5, "ticks": 7, "plus": 5, "minus": 2, "open": 101, "high": 103, "low": 100, "close": 103},
+    "next": {"L": 7.75, "q": 0.6473214285714286, "threshold": 5.016741071428571}
+  }
+]
